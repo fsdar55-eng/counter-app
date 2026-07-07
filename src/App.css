@@ -1,0 +1,170 @@
+/* body {
+    background-color: black !important;
+}
+
+.bigcard{
+
+width: 100%;
+height: 30%;
+display: flex;
+flex-direction: row;
+
+
+}
+
+
+.spaan {
+
+    font-family: serif;
+    font-size: 60px;
+    font-weight: 900;
+
+}
+
+
+
+.h4s {
+    font-size: 20px;
+    color: rgb(120, 124, 124);
+
+}
+
+body {
+    background-color: black;
+}
+
+.mains{
+
+margin: auto;
+ 
+
+} */
+
+.parent{
+
+    background-color: rgb(167, 172, 172);
+border-radius: 10px;
+
+width:400px;
+height: 300px;
+text-align: center;
+
+
+}
+.parent:hover{
+
+box-shadow: 10px 10px 10px 10px  rgb(28, 28, 29);
+transition: all ease-in-out 0.4s;
+
+}
+
+.child{
+
+margin: auto;
+margin-top: 50px;
+
+}
+
+
+.reset{
+
+width: 100px ;
+height: 40px;
+background-color: rgb(20, 20, 20);
+border-radius: 10px;
+border: none;
+color: rgb(224, 219, 219);
+
+
+}
+
+.reset:hover{
+
+width: 100px ;
+height: 40px;
+background-color: rgb(172, 192, 185);
+color: black;
+
+transition: all ease-in-out 0.9s;
+
+
+
+}
+
+.Decrement{
+
+width: 100px ;
+height: 40px;
+background-color: rgb(175, 11, 11);
+border-radius: 10px;
+border: none;
+color: rgb(224, 219, 219);
+
+}
+
+.Decrement:hover{
+
+width: 100px ;
+height: 40px;
+background-color: rgb(243, 229, 229);
+border-radius: 10px;
+border: none;
+color: rgb(216, 14, 14);
+transition: all ease-in-out 1s;
+}
+
+.Increments{
+
+
+width: 100px ;
+height: 40px;
+background-color: green;
+border-radius: 10px;
+border: none;
+color: rgb(235, 223, 216);
+
+
+
+}
+.Increments:hover{
+
+
+width: 100px ;
+height: 40px;
+background-color: rgb(216, 231, 216);
+border-radius: 10px;
+border: none;
+color: rgb(92, 53, 31);
+
+transition: all ease-in-out 1s;
+
+}
+.g1,.g2,.g3,.g4,.g5,.g6,.g7,.g8,.g9,.g10 {
+width: 35px;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+background-color: black;
+color: antiquewhite;
+border-radius: 10px;
+text-align: center;
+}
+.child1{
+
+
+display: flex;
+flex-direction: row;
+align-items: center;
+justify-content: center;
+
+
+
+}
+.main{
+
+background-color: black;
+height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+
+
+}
